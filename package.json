@@ -1,0 +1,8 @@
+{
+  "name": "twiggy-genie",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend install --include=dev && npm --prefix frontend run build && npm --prefix backend install --include=dev && cd backend && npx prisma generate && npm run build",
+    "start": "cd backend && npm start"
+  }
+}
